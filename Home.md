@@ -33,7 +33,7 @@ websocket API 是交易所面向外部开发者提供的开发接口。
 
 ```
 1. 服务端域名与端口：
-   host:apimqtt.coinsuper.com
+   host:api-mqtt.premium.coinsuper.com
    port:1883
    (注：Javascript中请使用host:api-mqtt-premium.coinsuper.com,port:443,isSSL:true)
 2. 客户端ID：
@@ -53,9 +53,9 @@ websocket API 是交易所面向外部开发者提供的开发接口。
 
 ```
 1. 服务端域名与端口：
-   host:apimqtt.coinsuper.com
+   host:api-mqtt.premium.coinsuper.com
    port:1883
-   (注：Javascript中请使用host:api-mqtt-premium.coinsuper.com,port:443,isSSL:true)
+   (注：Javascript中请使用host:api-mqtt.premium.coinsuper.com,port:443,isSSL:true)
 2. 客户端ID：
    clientId = $access_key
    (注：1.$access_key是用户开通API权限后获得的access_key；2.同一clientId只能用于同一个连接，同一个连接可以订阅多个topic)
